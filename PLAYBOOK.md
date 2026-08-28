@@ -2,6 +2,7 @@
 
 > Guide opératoire structuré en 4 volets (Définitions / Process / Documentation / Templates).
 > Projet personnel (POC), données 100% simulées, aucune mission client réelle — voir [`README.md`](README.md).
+> **Dernière mise à jour** : 08/08/2026
 
 ---
 
